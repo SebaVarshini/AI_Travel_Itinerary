@@ -72,12 +72,18 @@ cd AI_Travel_Itinerary
 python -m venv venv
 ```
 
+
+### Step 2: Replace it with this improved section
+
+<CodeBlock language="markdown" editable>
 ### 4. Activate the Virtual Environment
 
-Windows:
+Choose the command based on your operating system.
+
+**Windows (Command Prompt):**
 
 ```bash
-venv\Scripts\activate
+venv\Scripts\activate.bat
 ```
 
 ### 5. Install Dependencies
